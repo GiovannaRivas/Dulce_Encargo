@@ -1,0 +1,67 @@
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: #fdf8f4;
+}
+.label {
+    -fx-text-fill: #4a3a35;
+}
+.header {
+    -fx-background-color: #5a3a2e;
+}
+.header .title {
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+.header .subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #f3d9cf;
+}
+.section-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #5a3a2e;
+}
+.text-field {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #e5cfc6;
+    -fx-padding: 7;
+}
+.table-view {
+    -fx-background-radius: 7;
+    -fx-border-radius: 7;
+    -fx-border-color: #ecdcd4;
+}
+.table-view .column-header {
+    -fx-background-color: #f6e3dc;
+}
+.table-row-cell:selected {
+    -fx-background-color: #f2c4c4;
+}
+.table-row-cell:selected .text {
+    -fx-fill: #3e2620;
+}
+.button {
+    -fx-background-color: #efe4de;
+    -fx-text-fill: #3e2620;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 9 17;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-opacity: 0.85;
+}
+.primary-button {
+    -fx-background-color: #c96f7a;
+    -fx-text-fill: white;
+}
+.danger-button {
+    -fx-background-color: #dc2626;
+    -fx-text-fill: white;
+}
+.status {
+    -fx-font-size: 12px;
+    -fx-text-fill: #8a7069;
+}

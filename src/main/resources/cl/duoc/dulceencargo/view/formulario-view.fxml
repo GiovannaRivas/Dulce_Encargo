@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="14" styleClass="root" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.dulceencargo.controller.FormularioController">
+    <padding><Insets bottom="20" left="24" right="24" top="20" /></padding>
+    <Label fx:id="lblTitulo" styleClass="section-title" text="Nuevo pedido" />
+    <HBox spacing="20">
+        <VBox prefWidth="220" spacing="12">
+            <VBox spacing="6">
+                <Label text="Código" />
+                <TextField fx:id="txtCodigo" promptText="Ej. PAS-112-D" />
+            </VBox>
+            <VBox spacing="6">
+                <Label text="Tipo" />
+                <ComboBox fx:id="cmbTipo" maxWidth="Infinity" onAction="#cambiarTipo" promptText="Tipo de pedido" />
+            </VBox>
+            <VBox spacing="6">
+                <Label text="Estado" />
+                <ComboBox fx:id="cmbEstado" maxWidth="Infinity" />
+            </VBox>
+            <VBox spacing="6">
+                <Label text="Entrega" />
+                <ComboBox fx:id="cmbEntrega" maxWidth="Infinity" promptText="Retiro o Despacho" />
+            </VBox>
+            <VBox spacing="6">
+                <Label text="Sabor" />
+                <TextField fx:id="txtSabor" promptText="Ej. Chocolate" />
+            </VBox>
+        </VBox>
+        <VBox prefWidth="220" spacing="10">
+            <TitledPane fx:id="tpTorta" animated="false" collapsible="false" text="Torta">
+                <content>
+                    <VBox spacing="6">
+                        <Label text="Porciones" />
+                        <TextField fx:id="txtPorciones" promptText="Entre 8 y 40" />
+                        <CheckBox fx:id="chkTematica" text="Decoración temática" />
+                    </VBox>
+                </content>
+            </TitledPane>
+            <TitledPane fx:id="tpCupcakes" animated="false" collapsible="false" text="Cupcakes">
+                <content>
+                    <VBox spacing="6">
+                        <Label text="Cajas" />
+                        <TextField fx:id="txtCajas" promptText="Entre 1 y 10" />
+                        <Label text="Relleno" />
+                        <ComboBox fx:id="cmbRelleno" maxWidth="Infinity" promptText="Sin, Manjar o Nutella" />
+                    </VBox>
+                </content>
+            </TitledPane>
+            <TitledPane fx:id="tpGalletas" animated="false" collapsible="false" text="Galletas">
+                <content>
+                    <VBox spacing="6">
+                        <Label text="Docenas" />
+                        <TextField fx:id="txtDocenas" promptText="Entre 1 y 12" />
+                        <Label text="Tipo de galleta" />
+                        <ComboBox fx:id="cmbTipoGalleta" maxWidth="Infinity" promptText="Clasica, Decorada o Glaseada" />
+                    </VBox>
+                </content>
+            </TitledPane>
+        </VBox>
+        <VBox prefWidth="220" spacing="12">
+            <VBox spacing="6">
+                <Label text="Cliente" />
+                <ComboBox fx:id="cmbCliente" maxWidth="Infinity" promptText="Cliente registrado" />
+            </VBox>
+            <CheckBox fx:id="chkClienteNuevo" onAction="#cambiarModoCliente" text="Registrar cliente nuevo" />
+            <VBox spacing="6">
+                <Label text="RUT" />
+                <TextField fx:id="txtRut" promptText="Ej. 12345678-9" />
+            </VBox>
+            <VBox spacing="6">
+                <Label text="Nombre completo" />
+                <TextField fx:id="txtNombre" promptText="Ej. Ana Pérez Soto" />
+            </VBox>
+            <VBox spacing="6">
+                <Label text="Teléfono" />
+                <TextField fx:id="txtTelefono" promptText="Ej. 912345678" />
+            </VBox>
+            <VBox spacing="6">
+                <Label text="Dirección" />
+                <TextField fx:id="txtDireccion" promptText="Ej. Los Aromos 123" />
+            </VBox>
+        </VBox>
+    </HBox>
+    <HBox spacing="10">
+        <Button fx:id="btnGuardar" defaultButton="true" onAction="#guardarPedido" styleClass="primary-button" text="Guardar" />
+        <Button onAction="#cancelar" text="Cancelar" />
+    </HBox>
+</VBox>
